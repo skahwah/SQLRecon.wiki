@@ -168,7 +168,7 @@ Expected output:
 
 Expected output:
 ```
-[+] Executing notepad.exe on sql02
+[+] Executing powershell echo 1 > c:\temp\ole.txt as sa on sql02
 
 [+] Successfully executed command.
 ```
@@ -293,7 +293,7 @@ Expected output:
 
 Expected output:
 ```
-[+] Executing mspaint.exe as sa on sql01
+[+] Executing powershell echo 1 > c:\temp\ole.txt as sa on sql01
 
 [+] Successfully executed command.
 ```
