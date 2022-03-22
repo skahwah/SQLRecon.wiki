@@ -179,11 +179,9 @@ Expected output:
 
 Expected output:
 ```
-SQLRecon.exe -a local -s sql02 -d master -u sa -p Password123 -m olecmd -o "powershell -exec bypass -nop echo 1 > c:\temp\ole.txt"
+[+] Disabling Ole Automation Procedures on: sql02
 
-[+] Executing notepad.exe on sql02
-
-[+] Successfully executed command.
+[+] Successfully disabled OLE Automation Procedures.
 ```
 
 **enableclr**
@@ -291,7 +289,7 @@ Expected output:
 
 **iolecmd**
 
-`SQLRecon.exe -a local -s sql01 -d master -u map -p Password123 -m iolecmd -i sa -o mspaint.exe`
+`SQLRecon.exe -a local -s sql01 -d master -u map -p Password123 -m iolecmd -i sa -o "powershell -exec bypass -nop echo 1 > c:\temp\ole.txt"`
 
 Expected output:
 ```
