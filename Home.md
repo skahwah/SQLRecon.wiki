@@ -388,7 +388,7 @@ name | provider | data_source |
 SQL02 | SQLNCLI | SQL02 |
 ```
 
-## Using Impersonation Modules
+# Using Impersonation Modules
 
 ## iwhoami
 
@@ -583,7 +583,7 @@ Expected output:
 SUCCESS: Deleting job
 ```
 
-## Using Linked SQL Server Modules
+# Using Linked SQL Server Modules
 
 ## lquery
 
