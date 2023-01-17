@@ -1,7 +1,7 @@
 # Examples
 
 ## Enumerating Active Directory for MSSQL SPNs 
-`SQLRecon.exe -e`
+`SQLRecon.exe -e domain`
 
 Expected output:
 ```
