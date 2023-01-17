@@ -71,6 +71,32 @@ skawa@domain.com
 ```
 
 ## Using Standard Modules
+**info**
+
+`SQLRecon.exe -a Windows -s SQL01 -d master -m info`
+
+Expected output:
+```
+ComputerName:           SQL01\SQLEXPRESS
+DomainName:             LAB
+ServicePid:             2468
+ServiceName:            MSSQL$SQLEXPRESS
+ServiceAccount:         LocalSystem
+AuthenticationMode:     Windows and SQL Server Authentication
+ForcedEncryption:       0
+Clustered:              No
+SqlServerVersionNumber: 15.0.2095.3
+SqlServerMajorVersion:  2019
+SqlServerEdition:       Express Edition (64-bit)
+SqlServerServicePack:   RTM
+OsArchitecture:         X64
+OsMachineType:          ServerNT
+OsVersion:              Windows Server 2019 Standard
+OsVersionNumber:        2019
+CurrentLogin:           sa
+IsSysAdmin:             Yes
+ActiveSessions:         1
+```
 
 **query**
 
