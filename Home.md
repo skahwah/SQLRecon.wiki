@@ -33,8 +33,8 @@ Service:       MSSQLSvc
 SPN:           MSSQLSvc/sql-1.testlab.local:1433
 LastLogon:     12/01/0423 14:20:24
 ```
-
-# Authenticating using Windows credentials
+# Authentication
+## Using Windows credentials
 `SQLRecon.exe -a Windows -s SQL01 -d master -m whoami`
 
 Expected output:
@@ -50,7 +50,7 @@ User is a member of public role
 User is NOT a member of sysadmin role
 ```
 
-# Authenticating using Local credentials
+## Using Local credentials
 `SQLRecon.exe -a Local -s SQL02 -d master -u sa -p Password123 -m whoami`
 
 Expected output:
@@ -60,7 +60,7 @@ Expected output:
 sa
 ```
 
-# Authenticating using Azure AD credentials
+## Using Azure AD credentials
 `SQLRecon.exe -a azure -s azure.domain.com -d master -r domain.com -u skawa -p Password123 -m whoami`
 
 Expected output:
