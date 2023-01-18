@@ -358,7 +358,7 @@ A custom .NET assembly can be supplied to SQLRecon in three ways:
 
 Please refer to [sql.cs](https://gist.github.com/skahwah/c92a8ce41f529f40c14715c91b8f90ce) or [hollow.cs](https://gist.github.com/skahwah/a585e176e4a5cf319b0c759637f5c410) to see how to build a custom DLL that is compatible with SQL CLR attacks.
 
-### File Path
+### clr - File Path
 
 If you are looking to supply the DLL using a local file path, please note that the DLL has to reside on the compromised host. For example, if you are using a C2 framework like Cobalt Strike, you will need to:
 - Upload `hollow.dll` to the system you have a beacon on.
@@ -384,7 +384,7 @@ Expected output:
 [+] Cleaning up. Deleting DLL, stored procedure and hash from sp_add_trusted_assembly.
 ```
 
-### HTTP/S URL
+### clr - HTTP/S URL
 
 You can also supply the location of a DLL to `SQLRecon` via a HTTP or HTTPS link. In the example below, I've uploaded `sql.dll` to an AWS S3 bucket and created a temporary pre-signed URL. 
 
